@@ -50,7 +50,7 @@ SHEET_RE = re.compile(r'^[A-Z]{1,3}[-.]?\d{1,3}(?:[.-]\d{1,3})?[A-Z]?$')
 
 def _ocr(page, clip):
     import subprocess, tempfile
-    tmp = os.path.join(tempfile.gettempdir(), 'rc_title.png')
+    tmp = os.path.join(tempfile.gettempdir(), f'rc_title_{os.getpid()}.png')
     page.get_pixmap(dpi=300, clip=clip).save(tmp)
     try:
         return subprocess.run([TESS, tmp, '-', '--psm', '6'], capture_output=True, text=True,
@@ -255,7 +255,11 @@ def read_markup(page):
     if not mk.from_annots:
         read_flat_markup(page, mk)
     # merge overlapping regions
-    mk.regions = [(b, 'cloud') for b, _ in _cluster([r for r, _ in mk.regions], gap=4)] if mk.regions else []
+    groups = _cluster([r for r, _ in mk.regions], gap=4) if mk.regions else []
+    if mk.from_annots:                               # two comments side by side are two instructions: only merge them if they overlap
+        groups = [g for box, mem in groups for g in
+                  (_cluster(mem, gap=0) if len({t for cr, t in mk.comments if any(m.contains(cr) for m in mem)}) > 1 else [(box, mem)])]
+    mk.regions = [(b, 'cloud') for b, _ in groups]
     mk.regions = [(r, s) for r, s in mk.regions if r.width > 6 and r.height > 4]
     # comments with no region nearby become their own (text-only) markups
     for cr, txt in mk.comments:

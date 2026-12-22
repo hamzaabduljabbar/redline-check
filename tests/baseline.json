@@ -1,0 +1,1594 @@
+{
+ "madison-drafted": {
+  "p1_0_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_2": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p1_0_3": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p1_0_4": [
+   "EDIT FOUND - CHECK",
+   "likely right"
+  ],
+  "p1_0_5": [
+   "EDIT FOUND - CHECK",
+   "likely right"
+  ],
+  "p1_0_6": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_1": [
+   "EDIT FOUND - CHECK",
+   "likely right"
+  ],
+  "p2_1_2": [
+   "EDIT FOUND - CHECK",
+   "likely right"
+  ],
+  "p2_1_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_4": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p2_1_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_6": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ]
+ },
+ "madison-untouched": {
+  "p1_0_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_6": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_6": [
+   "NO EDIT FOUND",
+   ""
+  ]
+ },
+ "seattle-done": {
+  "p10_295c_1": [
+   "EDIT MATCHES",
+   "likely right"
+  ],
+  "p11_295d_1": [
+   "EDIT MATCHES",
+   "likely right"
+  ],
+  "p12_314b_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p12_314b_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p12_314b_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p13_316_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p14_424a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p14_424a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p15_430a_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p16_456a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p17_456b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p18_700_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p1_003h_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p2_230_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p3_260c_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p3_260c_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p4_266_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p5_283_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p6_286a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p6_286a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p6_286a_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p6_286a_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p6_286a_5": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p6_286a_6": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p6_286a_7": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p6_286a_8": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p7_286b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p8_295a_1": [
+   "EDIT MATCHES",
+   "likely right"
+  ],
+  "p9_295b_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p9_295b_2": [
+   "EDIT MATCHES",
+   "likely right"
+  ]
+ },
+ "seattle-full-done": {
+  "p10_141_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p10_141_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p10_141_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p11_230_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p11_230_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p11_230_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p12_240_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p12_240_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p13_260a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p14_260b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p14_260b_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p14_260b_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p16_263a_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p16_263a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p17_264_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p17_264_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p18_265a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p19_265b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p20_266_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p21_270_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p23_286a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p24_286b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p25_301_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p26_302_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p27_310a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p27_310a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p27_310a_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p28_310b_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p28_310b_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p28_310b_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p29_311b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p29_311b_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p2_002e_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p30_312_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p31_313_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p31_313_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p31_313_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p32_314a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p32_314a_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p32_314a_3": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p32_314a_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p33_314b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p33_314b_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p33_314b_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p33_314b_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p33_314b_5": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p33_314b_6": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p34_340a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p34_340a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p35_340b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p35_340b_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p35_340b_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p36_350_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p36_350_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p37_359_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p38_401_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p38_401_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p38_401_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p38_401_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p38_401_5": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p38_401_6": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p38_401_7": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p39_402_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p39_402_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p39_402_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p3_003f_1": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p40_403_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p41_405a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p41_405a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p42_405c_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p42_405c_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p42_405c_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p42_405c_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p43_406_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p44_410_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p44_410_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p44_410_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p44_410_4": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p44_410_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p46_422a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p46_422a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p46_422a_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p46_422a_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p46_422a_5": [
+   "REVIEW",
+   ""
+  ],
+  "p46_422a_6": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p46_422a_7": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p47_422b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p47_422b_2": [
+   "REVIEW",
+   ""
+  ],
+  "p47_422b_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p47_422b_4": [
+   "REVIEW",
+   ""
+  ],
+  "p47_422b_5": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_10": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_5": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_6": [
+   "REVIEW",
+   ""
+  ],
+  "p48_422c_7": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_8": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p48_422c_9": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p49_422d_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p49_422d_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p49_422d_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p49_422d_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p4_003g_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p50_422e_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p50_422e_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p50_422e_3": [
+   "REVIEW",
+   ""
+  ],
+  "p50_422e_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p50_422e_5": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p50_422e_6": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p51_422f_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p51_422f_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p52_422g_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p52_422g_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p52_422g_3": [
+   "REVIEW",
+   ""
+  ],
+  "p52_422g_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p52_422g_5": [
+   "REVIEW",
+   ""
+  ],
+  "p53_422h_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p53_422h_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p54_422i_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p55_422k_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p55_422k_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p55_422k_3": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p55_422k_4": [
+   "REVIEW",
+   ""
+  ],
+  "p56_422l_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p56_422l_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p56_422l_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p56_422l_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p57_424a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p57_424a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p58_430a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p58_430a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p58_430a_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p58_430a_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p58_430a_5": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p58_430a_6": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p58_430a_7": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p59_430b_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p59_430b_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p5_020c_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p5_020c_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p5_020c_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p60_431_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p60_431_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p61_440b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p62_510a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p62_510a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p62_510a_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p63_541a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p63_541a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p64_543a_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p64_543a_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p64_543a_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p64_543a_4": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p64_543a_5": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p65_543b_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p65_543b_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p65_543b_3": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p66_550a_1": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p66_550a_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p67_562b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p67_562b_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p68_710b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p68_710b_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p69_710c_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p70_712_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p70_712_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p71_717_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p72_750_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p72_750_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p73_775_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p74_780_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p75_800_1": [
+   "REVIEW",
+   ""
+  ],
+  "p76_801_1": [
+   "REVIEW",
+   ""
+  ],
+  "p8_132b_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p9_133_1": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p9_133_2": [
+   "EDIT MATCHES",
+   ""
+  ],
+  "p9_133_3": [
+   "EDIT FOUND - CHECK",
+   ""
+  ]
+ },
+ "seattle-full-not-done": {
+  "002e_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "003g_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "020c_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "240_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "265a_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "265b_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "301_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "302_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "314b_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "340a_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "340b_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "359_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "402_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "405c_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "406_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "410_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "422c_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "422i_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "422l_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "430a_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "430b_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "541a_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "543a_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "710b_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "710c_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "717_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "775_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "800_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "801_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p10_141_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p10_141_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p10_141_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p11_230_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p11_230_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p11_230_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p13_260a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p14_260b_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p14_260b_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p14_260b_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p16_263a_1": [
+   "NO EDIT FOUND - CHECK",
+   ""
+  ],
+  "p16_263a_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p17_264_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p17_264_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p20_266_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p21_270_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p23_286a_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p24_286b_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p27_310a_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p27_310a_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p27_310a_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p28_310b_1": [
+   "NO EDIT FOUND - CHECK",
+   ""
+  ],
+  "p28_310b_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p28_310b_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p29_311b_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p29_311b_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p30_312_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p31_313_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p31_313_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p31_313_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p32_314a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p32_314a_2": [
+   "NO EDIT FOUND - CHECK",
+   ""
+  ],
+  "p32_314a_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p32_314a_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p36_350_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p36_350_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p38_401_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p38_401_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p38_401_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p38_401_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p38_401_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p38_401_6": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p38_401_7": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p3_003f_1": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p40_403_1": [
+   "NO EDIT FOUND - CHECK",
+   ""
+  ],
+  "p41_405a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p41_405a_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p46_422a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p46_422a_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p46_422a_3": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p46_422a_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p46_422a_5": [
+   "REVIEW",
+   ""
+  ],
+  "p46_422a_6": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p46_422a_7": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p47_422b_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p47_422b_2": [
+   "REVIEW",
+   ""
+  ],
+  "p47_422b_3": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p47_422b_4": [
+   "REVIEW",
+   ""
+  ],
+  "p47_422b_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p49_422d_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p49_422d_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p49_422d_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p49_422d_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p50_422e_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p50_422e_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p50_422e_3": [
+   "REVIEW",
+   ""
+  ],
+  "p50_422e_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p50_422e_5": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p50_422e_6": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p51_422f_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p51_422f_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p52_422g_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p52_422g_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p52_422g_3": [
+   "REVIEW",
+   ""
+  ],
+  "p52_422g_4": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p52_422g_5": [
+   "REVIEW",
+   ""
+  ],
+  "p53_422h_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p53_422h_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p55_422k_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p55_422k_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p55_422k_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p55_422k_4": [
+   "REVIEW",
+   ""
+  ],
+  "p57_424a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p57_424a_2": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p60_431_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p60_431_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p61_440b_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p62_510a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p62_510a_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p62_510a_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p65_543b_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p65_543b_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p65_543b_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p66_550a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p66_550a_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p67_562b_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p67_562b_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p70_712_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p70_712_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p72_750_1": [
+   "NO EDIT FOUND - CHECK",
+   ""
+  ],
+  "p72_750_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p74_780_1": [
+   "EDIT FOUND - CHECK",
+   ""
+  ],
+  "p8_132b_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p9_133_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p9_133_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p9_133_3": [
+   "NO EDIT FOUND - CHECK",
+   ""
+  ]
+ },
+ "seattle-not-done": {
+  "003h_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "230_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "260c_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "295d_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "314b_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "316_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "424a_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "430a_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "456a_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "456b_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "700_not-found": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p10_295c_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p4_266_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p5_283_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p6_286a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p6_286a_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p6_286a_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p6_286a_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p6_286a_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p6_286a_6": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p6_286a_7": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p6_286a_8": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p7_286b_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p8_295a_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p9_295b_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p9_295b_2": [
+   "NO EDIT FOUND",
+   ""
+  ]
+ }
+}

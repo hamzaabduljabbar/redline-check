@@ -59,6 +59,13 @@ City of Greater Sudbury sample red-line sheets (freehand red pen, no clouds, rot
 
 Arizona DOT change-order sheets (2025 redlines vs the 2026 sheet): the reviewer's station changes were not made, reported NO EDIT FOUND (an older version wrongly said edited).
 
+## Does it still work?
+```
+python tests/scorecard.py           # 4 quick sets with known answers, about a minute
+python tests/scorecard.py --full    # also the full 76-sheet Seattle set
+```
+It runs the tool on public city drawings where the right answer is known, and fails if any answer changed or an undone redline is called done. GitHub runs it every Monday with the locked library versions and with the newest ones. Needs Tesseract for two of the sets. If a new library version breaks something, use `pip install -r requirements-lock.txt`. Known limits and what we want to improve next: [LIMITATIONS.md](LIMITATIONS.md).
+
 ## Limits (beta)
 - It checks. It does not edit your CAD file.
 - Drawing-only changes with no text ("arrows removed") go to REVIEW.

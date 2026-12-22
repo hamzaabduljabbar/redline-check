@@ -1,0 +1,4 @@
+# Versions the saved baseline was made with. If a newer library breaks something: pip install -r requirements-lock.txt
+pymupdf==1.28.2
+pillow==12.3.0
+numpy==2.5.4

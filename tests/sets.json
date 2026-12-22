@@ -1,0 +1,71 @@
+{
+ "seattle-done": {
+  "about": "City of Seattle redlines vs the revised sheets: every change was made",
+  "markup": "fixtures/seattle-markup.pdf",
+  "revised": "fixtures/seattle-revised.pdf",
+  "as_revised": true,
+  "truth": "done"
+ },
+ "seattle-not-done": {
+  "about": "same redlines vs the 2020 sheets: no change was made",
+  "markup": "fixtures/seattle-markup.pdf",
+  "revised": "fixtures/seattle-old.pdf",
+  "as_revised": true,
+  "truth": "none"
+ },
+ "madison-drafted": {
+  "about": "12 value changes on City of Madison tables: 4 drafted right, 4 with a wrong value, 4 not at all",
+  "markup": "fixtures/madison-markup.pdf",
+  "revised": "fixtures/madison-drafted.pdf",
+  "truth": {
+   "p1_0_1": "none",
+   "p1_0_2": "wrong",
+   "p1_0_3": "wrong",
+   "p1_0_4": "right",
+   "p1_0_5": "right",
+   "p1_0_6": "none",
+   "p2_1_1": "right",
+   "p2_1_2": "right",
+   "p2_1_3": "none",
+   "p2_1_4": "wrong",
+   "p2_1_5": "none",
+   "p2_1_6": "wrong"
+  }
+ },
+ "madison-untouched": {
+  "about": "same markup vs the sheets before any edit",
+  "markup": "fixtures/madison-markup.pdf",
+  "revised": "fixtures/madison-untouched.pdf",
+  "truth": "none"
+ },
+ "seattle-full-done": {
+  "about": "all 76 Seattle redline sheets vs the published 2023 set",
+  "full": true,
+  "split": true,
+  "as_revised": true,
+  "truth": "done",
+  "markup": {
+   "url": "https://www.seattle.gov/documents/Departments/SPU/construction-resources/standards-guidelines/specifications-plans/2023-Redline-Markups.pdf",
+   "sha256": "33c0de310eb0595451afba2d098d0b0307e246c80bcf7216f8717f50d811df62"
+  },
+  "revised": {
+   "url": "https://www.seattle.gov/documents/Departments/SPU/Engineering/specifications-plans/2023-Standard-Plans.pdf",
+   "sha256": "84a4b858fbc56ce4dc99bd329b8b86baf723db0ca223ba2319fe4431c9b2e7d5"
+  }
+ },
+ "seattle-full-not-done": {
+  "about": "all 76 vs the 2020 set",
+  "full": true,
+  "split": true,
+  "as_revised": true,
+  "truth": "none",
+  "markup": {
+   "url": "https://www.seattle.gov/documents/Departments/SPU/construction-resources/standards-guidelines/specifications-plans/2023-Redline-Markups.pdf",
+   "sha256": "33c0de310eb0595451afba2d098d0b0307e246c80bcf7216f8717f50d811df62"
+  },
+  "revised": {
+   "url": "https://www.seattle.gov/documents/Departments/SPU/Engineering/2020_Standard_Plans.pdf",
+   "sha256": "02f884ca6075bf5e2230a3766db3a6a6f9e657bccb9c03bd8ffe48dd8756cfe5"
+  }
+ }
+}

@@ -2,4 +2,9 @@ data/
 out/
 *.pdf
 !examples/**/*.pdf
+!tests/fixtures/*.pdf
+tests/.cache/
+tests/local_*.json
+tests/scorecard.md
+tests/scorecard.json
 __pycache__/
