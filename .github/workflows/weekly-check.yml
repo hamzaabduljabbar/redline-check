@@ -1,0 +1,62 @@
+name: Weekly check
+# Runs the scorecard with the locked versions and with the newest ones, so a library update that breaks the tool shows up here first.
+on:
+  schedule:
+    - cron: '17 3 * * 1'      # Monday 03:17 UTC
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  scorecard:
+    runs-on: windows-latest      # the baseline was made on Windows
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: locked, python: '3.12', reqs: requirements-lock.txt}
+          - {name: newest, python: '3.x', reqs: requirements.txt}
+    name: scorecard (${{ matrix.name }})
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: choco install tesseract --no-progress -y
+      - run: python -m pip install --upgrade -r ${{ matrix.reqs }}
+      - run: python tests/scorecard.py
+      - if: always()
+        shell: bash
+        run: cat tests/scorecard.md >> "$GITHUB_STEP_SUMMARY" || true
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: scorecard-${{ matrix.name }}
+          path: tests/scorecard.*
+          if-no-files-found: ignore
+
+  report:
+    # weekly run only: open one issue when it fails, and keep the schedule alive
+    # (GitHub switches off schedules in public repos after 60 days without activity)
+    needs: scorecard
+    if: always() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: gh api -X PUT "repos/$GH_REPO/actions/workflows/weekly-check.yml/enable"
+      - if: needs.scorecard.result != 'success'
+        run: |
+          title="Weekly check failed"
+          body="The scorecard no longer matches the baseline: $GITHUB_SERVER_URL/$GH_REPO/actions/runs/$GITHUB_RUN_ID"
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then gh issue comment "$n" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
