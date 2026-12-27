@@ -1,4 +1,104 @@
 {
+ "madison-comments-left-drafted": {
+  "p1_0_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_2": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p1_0_3": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p1_0_4": [
+   "EDIT FOUND - CHECK",
+   "likely right"
+  ],
+  "p1_0_5": [
+   "EDIT FOUND - CHECK",
+   "likely right"
+  ],
+  "p1_0_6": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_1": [
+   "EDIT FOUND - CHECK",
+   "likely right"
+  ],
+  "p2_1_2": [
+   "EDIT FOUND - CHECK",
+   "likely right"
+  ],
+  "p2_1_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_4": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ],
+  "p2_1_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_6": [
+   "EDIT FOUND - CHECK",
+   "likely wrong"
+  ]
+ },
+ "madison-comments-left-untouched": {
+  "p1_0_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p1_0_6": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_1": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_2": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_3": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_4": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_5": [
+   "NO EDIT FOUND",
+   ""
+  ],
+  "p2_1_6": [
+   "NO EDIT FOUND",
+   ""
+  ]
+ },
  "madison-drafted": {
   "p1_0_1": [
    "NO EDIT FOUND",

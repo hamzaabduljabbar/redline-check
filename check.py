@@ -351,13 +351,23 @@ def reviewer_mask(mk, rect, dpi, size):
     im = ink(_mask_cache[key][1], rect, dpi, size=size)
     return im.filter(ImageFilter.MaxFilter(5))
 
+def only_old_comments(mk, cp, rect, A):
+    """revised PDF sent back with the reviewer's comments still on it: are all comments in this area the reviewer's own
+    (same type, text, colours and place on both sheets)? Then they are not an edit. Anything the drafter added still counts.
+    Instructions mode only, and never for strikeouts: so it can never lead to EDIT MATCHES."""
+    if MODE != 'instructions' or not mk.from_annots: return False
+    def key(a): return (a.type[1], (a.info.get('content') or '').strip(), str(a.colors))
+    old = [(key(a), A.rect(a.rect)) for a in mk.page.annots() or []]
+    here = [(key(a), fz.Rect(a.rect)) for a in cp.annots() or [] if a.rect.intersects(rect)]
+    return bool(here) and all(k[0] != 'StrikeOut' and any(k == k2 and max(abs(u - v) for u, v in zip(r, r2)) < 1.5 for k2, r2 in old) for k, r in here)
+
 def raster_score(mk, cp, rect, A, dpi=100):
     from PIL import ImageChops, ImageFilter
     inner = rect + (5, 5, -5, -5)
     if inner.width < 5 or inner.height < 5: inner = rect
     a = ink(mk.page, inner, dpi, annots=False)
     if min(a.size) < 8: return None                 # sliver: too thin to compare (PIL filters crash on it)
-    b = ink(cp, A.rect(inner), dpi / A.s, size=a.size)
+    b = ink(cp, A.rect(inner), dpi / A.s, annots=not only_old_comments(mk, cp, A.rect(inner), A), size=a.size)
     m = reviewer_mask(mk, inner, dpi, a.size)
     a = ImageChops.subtract(a, m); b = ImageChops.subtract(b, m)
     da, db = a.filter(ImageFilter.MaxFilter(5)), b.filter(ImageFilter.MaxFilter(5))
