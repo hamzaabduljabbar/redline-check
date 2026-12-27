@@ -9,5 +9,6 @@ Public documents, used only to test this tool. **Not for construction.**
 | madison-untouched.pdf | City of Madison contract 8716, sheets P47 and P31B |
 | madison-markup.pdf | the same two sheets with 12 test comments added by us |
 | madison-drafted.pdf | the same two sheets with table values **changed by us** (some wrong on purpose) |
+| madison-drafted-comments-left.pdf | madison-drafted.pdf with the 12 test comments left on it (tests/make_comments_left.py) |
 
 The MIT licence of this repo covers the code, not these drawings.

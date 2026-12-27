@@ -38,6 +38,31 @@
   "revised": "fixtures/madison-untouched.pdf",
   "truth": "none"
  },
+ "madison-comments-left-untouched": {
+  "about": "the marked-up PDF sent back as the revised one: nothing edited, the reviewer's comments still on it",
+  "markup": "fixtures/madison-markup.pdf",
+  "revised": "fixtures/madison-markup.pdf",
+  "truth": "none"
+ },
+ "madison-comments-left-drafted": {
+  "about": "madison-drafted with the reviewer's comments still on it: same 12 answers",
+  "markup": "fixtures/madison-markup.pdf",
+  "revised": "fixtures/madison-drafted-comments-left.pdf",
+  "truth": {
+   "p1_0_1": "none",
+   "p1_0_2": "wrong",
+   "p1_0_3": "wrong",
+   "p1_0_4": "right",
+   "p1_0_5": "right",
+   "p1_0_6": "none",
+   "p2_1_1": "right",
+   "p2_1_2": "right",
+   "p2_1_3": "none",
+   "p2_1_4": "wrong",
+   "p2_1_5": "none",
+   "p2_1_6": "wrong"
+  }
+ },
  "seattle-full-done": {
   "about": "all 76 Seattle redline sheets vs the published 2023 set",
   "full": true,
